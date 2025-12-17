@@ -1,0 +1,1285 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'MyFont';
+    src: url('vfont.otf') format('opentype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+body {
+    min-height: 100vh;
+    max-width: 100%;
+    overflow-x: hidden;
+    background-color: #3f3f3f;
+    font-family: 'MyFont', sans-serif;
+}
+
+
+.parallax {
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url(download\ \(4\).gif);
+        background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; /* image covers entire section */
+    
+}
+
+#backg {
+    width: 100%;
+}
+
+
+
+
+
+#title {
+    position: absolute;
+    width: 80vw; /* responsive width */
+    max-width: 70rem;
+    top: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    animation: wave 15s ease-in-out infinite;
+}
+
+
+
+.symbiote{
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: 155vh;
+    color: rgb(0, 0, 0);
+    background-color: color(#3f3f3f);
+    margin: 0%;
+    width: 100%;
+    background-image: url('graybg.png');
+    background-size: cover;
+}
+.symbiote img {
+    position: absolute;
+}
+
+
+#cloud {
+    position: absolute;
+    top: 13rem;
+    width: 100rem;
+    z-index: 2;
+    right: -30rem;
+    animation: float 6s ease-in-out infinite alternate;
+}
+
+#cloud2{
+    position: absolute;
+    top: 5rem;
+    width: 70rem;
+    z-index: 2;
+    right: 40rem;
+    animation: float 3s ease-in-out infinite alternate;
+}
+
+#cloud3{
+    position: absolute;
+    top: 4rem;
+    width: 70rem;
+    z-index: 2;
+    right: -40rem;
+    animation: float 4s ease-in-out infinite alternate;
+}
+
+#cloud4{
+    position: absolute;
+    top: 20rem;
+    width: 80rem;
+    z-index: 2;
+    right: -40rem;
+    animation: float 2s ease-in-out infinite alternate;
+    overflow-x: hidden;
+    transform: rotate(180deg);
+}
+
+#cloud5{
+    position: absolute;
+    top: 20rem;
+    width: 60rem;
+    z-index: 2;
+    right: 30rem;
+    animation: float 1.5s ease-in-out infinite alternate;
+}
+
+#cloud  { position: absolute; top: 13vh; width: 100vw; right: -40vw; z-index: 2; }
+#cloud2 { position: absolute; top: 5vh;  width: 60vw; right: 20vw; z-index: 2; }
+#cloud3 { position: absolute; top: 4vh;  width: 60vw; right: -40vw; z-index: 2; }
+#cloud4 { position: absolute; top: 20vh; width: 50vw; right: -5vw; z-index: 2; transform: rotate(180deg);}
+#cloud5 { position: absolute; top: 20vh; width: 50vw; right: 5vw; z-index: 2; }
+
+
+
+
+#tvenom {
+    position: absolute; /* allows free movement */
+    left:1rem;
+    bottom: 1rem;
+    z-index: 1;
+    width: 100%;
+}
+
+
+.symbiote {
+    position: relative; /* required for absolute clouds */
+    width: 100%;
+    height: 155vh;
+    background-image: url('graybg.png');
+    background-size: cover;
+    background-position: center;
+}
+
+
+#bare {
+    position: absolute;
+    width: 40rem;
+    
+}
+
+
+
+.section3{
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: 130vh;  
+    background-color: #747475;
+
+}
+
+
+#panel1 {
+    position: absolute;
+    width: 50rem;
+    height: 20rem;
+    bottom: 20rem;
+}
+
+
+#zoom{
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 3rem;                   /* initial big size */
+    transform: scale(2) translateY(100px); /* start below viewport */
+    opacity: 0;                         /* fade in */
+    transition: transform 0.2s linear, opacity 0.2s linear;
+    bottom: 10rem;
+}
+
+#zoomx{
+    position: absolute;
+    width: 100%;
+    bottom: 5rem;
+    text-align: center;
+    color: white;
+    font-size: 3rem;                   /* initial big size */
+    transform: scale(3) translateY(100px); /* start below viewport */
+    opacity: 0;                         /* fade in */
+    transition: transform 0.2s linear, opacity 1s linear;
+}   
+
+
+#zoomy{
+    position: absolute;
+    width: 100%;
+    bottom: -3rem;
+    text-align: center;
+    color: white;
+    font-size: 3rem;                   
+    transform: scale(3) translateY(100px); 
+    opacity: 0;                         
+    transition: transform 0.2s linear, opacity 1s linear;
+    right: 25rem;
+}   
+
+#panel2 {
+    position: absolute;
+    width: 70rem;
+    height: 40rem;
+    bottom: 20rem;
+    opacity: 0;
+    transition: opacity 0.1s ease-out;
+    
+}
+
+
+#graybg3{
+    position: absolute;
+    width: 100rem;
+}
+
+
+
+
+#panel2text {
+    position: absolute;
+    color: rgb(255, 255, 255);
+    bottom: 14rem;
+    font-size: 2.5rem;
+}
+
+
+
+.section4{
+    position: relative;
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: 200vh;  
+    background-color: #747475;
+    margin-top: 0%;
+    width: 100%;
+    background-image: url(graybg2.png);
+    background-size: cover;
+}
+
+#panel3 {
+    position: absolute;
+    width: 30rem;
+    height: 25rem;
+    bottom: 60rem;
+    left: 45rem;
+    animation: float 3s ease-in-out infinite alternate;
+}
+
+#agh {
+    opacity: 0;                  /* start invisible */
+    transform: translateY(100px); /* start lower */
+    transition: opacity 1s ease-out, transform 1s ease-out;
+    position: absolute;
+    width: 25rem;                /* adjust as needed */
+    bottom: 75rem;               /* adjust position */
+    left: 58rem;                   /* keep horizontal center */
+    transform: translateY(50px); /* vertical offset only */
+    animation: float 1s ease-in-out infinite;
+}
+
+
+#ah {
+    opacity: 0;                  /* start invisible */
+    transform: translateY(50px); /* start lower */
+    transition: opacity 1s ease-out, transform 1s ease-out;
+    position: absolute;
+    width: 25rem;                /* adjust as needed */
+    bottom: 48rem;               /* adjust position */
+    right: 23rem;                   /* keep horizontal center */
+    transform: translateY(50px); /* vertical offset only */
+    animation: float 4s ease-in-out infinite;
+}
+
+
+#paneltxt {
+    opacity: 1;                  /* start invisible */
+    transform: translateY(50px); /* start lower */
+    transition: opacity 1s ease-out, transform 1s ease-out;
+    position: absolute;
+    width: 25rem;                /* adjust as needed */
+    bottom: 40rem;               /* adjust position */
+    left: 30rem;                   /* keep horizontal center */
+    transform: translateY(50px); /* vertical offset only */
+}
+
+
+
+
+
+#panel6 {
+    position: absolute;
+    width: 35rem;
+    height: 40rem;
+    bottom: 30rem;
+    right: 3rem;
+    animation: wave 15s ease-in-out infinite;
+}
+#panel6text {
+    position: absolute;
+    bottom: 25rem;
+    font-size: 1.5rem;
+    right: 12rem;
+    color: rgb(255, 255, 255);
+}
+
+#panel3text {
+    position: absolute;
+    bottom: 65rem;
+    font-size: 1.5rem;
+    left: 30rem;
+    color: rgb(255, 255, 255);
+}
+
+
+.section5{
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: 100vh;  
+    background-color: #747475;
+    margin-top: 0%;
+    width: 100%;
+}
+
+
+#panel4 {
+    position: absolute;
+    width: 35rem;
+    height: 40rem;
+    bottom: 10rem;
+    left: 30rem;
+    animation: wave 5s ease-in-out infinite;
+}
+
+#panelbg {
+    position: absolute;
+    width: 35rem;
+    height: 40rem;
+    bottom: 10rem;
+    left: 13rem;
+}
+#panel4text {
+    position: absolute;
+    color: rgb(255, 255, 255);
+    bottom: 5rem;
+    font-size: 1.5rem;
+    left: 13rem;
+}
+
+#panel5 {
+    position: absolute;
+    width: 50rem;
+    height: 50rem;
+    bottom: 10rem;
+    right: 20rem;
+    animation: wave 15s ease-in-out infinite;
+}
+#panel5text {
+    position: absolute;
+    color: white;
+    bottom: 30rem;
+    font-size: 3rem;
+    right: 10rem;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: transform 0.2s ease-out, opacity 0.2s ease-out;
+}
+
+
+
+
+@keyframes float {
+    0% {
+        transform: translate(-50%, -50%) translateY(0px);
+    }
+    50% {
+        transform: translate(-50%, -50%) translateY(-20px); /* move up */
+    }
+    100% {
+        transform: translate(-50%, -50%) translateY(0px);  /* move back */
+    }
+}
+
+@keyframes wave {
+    0% {
+        transform: translateX(-50%) translateY(0px) rotate(0deg);
+    }
+    25% {
+        transform: translateX(-45%) translateY(-10px) rotate(1deg);
+    }
+    50% {
+        transform: translateX(-50%) translateY(-20px) rotate(0deg);
+    }
+    75% {
+        transform: translateX(-55%) translateY(-10px) rotate(-1deg);
+    }
+    100% {
+        transform: translateX(-50%) translateY(0px) rotate(0deg);
+    }
+}
+
+
+
+.symbiote h1, .symbiote p{
+    transform-style: preserve-3d; /* allow 3D rotation */
+    transition: transform 0.1s ease; /* smooth motion */
+    /* keep initial transforms if you have scale/translate */
+}
+
+#introduction{
+    position: absolute;
+    animation: wave 15s ease-in-out infinite;
+    right: 0rem;
+    top: -15rem;
+    
+}
+
+
+#bubble {
+    position: absolute;
+    opacity: 0;
+    transform: translateY(40px); /* start lower */
+    transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+}
+
+.characterintro {
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: 130vh;
+    background-color: #747475;
+}
+
+
+.bgcharacter1 {
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    background-image: url('cbg.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; /* image covers entire section */
+    height: 100vh; /* your scroll space */
+}
+
+.bgcharacter2 {
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url();
+    background-size: cover;
+
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    background-image: url('cbg2.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; /* image covers entire section */
+    height: 130vh; /* your scroll space */
+    
+}
+
+.bgcharacter3 {
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: 130vh;
+    background-image: url(cbg3.png);
+    background-size: cover;
+}
+
+.bgcharacter4 {
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: 130vh;
+    background-image: url(cbg4.png);
+    background-size: cover;
+}
+
+
+.bgcharacter5 {
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: 130vh;
+    background-image: url(cbg5.png);
+    background-size: cover;
+}
+
+.black {
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    background-color: black; /* image covers entire section */
+    height: 200vh; /* your scroll space */
+}
+
+
+
+
+#cvenom{
+    position: absolute;
+    left: 28rem;
+    width: 40rem;
+    top: 15rem;
+    animation: float 4s ease-in-out infinite;
+}
+
+#ctoxin{
+    position: absolute;
+    right: 20rem;
+    width: 30rem;
+    bottom: -19rem;
+    animation: float 4s ease-in-out infinite;
+}
+
+
+#cbrock{
+    position: absolute;
+    left: 33rem;
+    width:25rem;
+    top: 20rem;
+    animation: float 10s ease-in-out infinite;
+}
+
+#cagony {
+    position: absolute;
+    width: 18rem;
+    right: 5rem;
+    top: 30rem;
+    transform: translateX(-50%);
+    will-change: transform, opacity, top;
+    z-index: 1;
+
+    opacity: 0; /* start hidden */
+    
+    animation: float 3s ease-in-out infinite;
+}
+
+
+#carnage{
+    position: absolute;
+    left: 51rem;
+    width: 30rem;
+    bottom: -5rem;
+    animation: float 2s ease-in-out infinite;
+    z-index: 1;
+}
+
+#cphage{
+    position: absolute;
+    left: 30rem;
+    width: 36rem;
+    bottom: -36rem;
+    animation: float 9s ease-in-out infinite;
+    z-index: 1;
+}
+#criot{
+    position: absolute;
+    right: -20rem;
+    width: 55rem;
+    top: 3rem;
+    animation: float 15s ease-in-out infinite;
+    z-index: 1;
+}
+
+#chybrid{
+    position: absolute;
+    width:25rem;
+    bottom: 10rem;
+    right: 20rem;
+    animation: float 10s ease-in-out infinite;
+    transition: transform 0.1s linear, opacity 0.1s linear;
+}
+
+#csleeper{
+    position: absolute;
+    width:40rem;
+    bottom: -40rem;
+    left: 30rem;
+    animation: float 10s ease-in-out infinite;
+    z-index: 1;
+}
+
+
+#clasher{
+    position: absolute;
+    width:40rem;
+    bottom: -5rem;
+    right: -10rem;
+    animation: float 10s ease-in-out infinite;
+    z-index: 1;
+}
+
+#canti{
+    position: absolute;
+    width:40rem;
+    top: 5rem;
+    right: 20rem;
+    animation: float 10s ease-in-out infinite;
+    z-index: 1;
+}
+
+#nvenom {
+    position: absolute;
+    z-index: 1;
+    width: 20rem;
+    transition: transform 0.1s linear, opacity 0.1s linear;
+    left: 35rem;
+    width: 20rem;
+    bottom: -11rem;
+}
+
+#ntoxin {
+    position: absolute;
+    z-index: 1;
+    width: 20rem;
+    transition: transform 0.1s linear, opacity 0.1s linear;
+    right: 30rem;
+    bottom: 20rem;
+}
+
+#nbrock {
+    position: absolute;
+    z-index: 1;
+    transition: transform 0.1s linear, opacity 0.1s linear;
+    left: 30rem;
+    width: 30rem;
+    bottom: -15rem;
+}
+
+#ncarnage {
+    position: absolute;
+    z-index: 1;
+    width: 30rem;
+    transition: transform 0.1s linear, opacity 0.1s linear;
+    left: 38rem;
+    bottom: 28rem;
+}
+
+
+#nagony {
+    position: absolute;
+    z-index: 1;
+    width: 15rem;
+    transition: transform 0.1s linear, opacity 0.1s linear;
+    right: 8rem;
+    bottom: 40rem;
+}
+
+#nphage {
+    position: absolute;
+    z-index: 1;
+    width: 30rem;
+    transition: transform 0.1s linear, opacity 0.1s linear;
+    left: 8rem;
+    bottom: 5rem;
+}
+
+#nriot {
+    position: absolute;
+    z-index: 1;
+    width: 30rem;
+    transition: transform 0.1s linear, opacity 0.1s linear;
+    right: 1rem;
+    bottom: 2rem;
+}
+
+#nhybrid{
+    position: absolute;
+    z-index: 1;
+    width: 30rem;
+    transition: transform 0.1s linear, opacity 0.1s linear;
+    right: 15rem;
+    top: 20rem;
+}
+
+#nsleeper{
+    position: absolute;
+    z-index: 1;
+    width: 30rem;
+    transition: transform 0.1s linear, opacity 0.1s linear;
+    left: 15rem;
+    bottom: 10rem;
+}
+
+#nlasher{
+    position: absolute;
+    z-index: 1;
+    width: 30rem;
+    transition: transform 0.1s linear, opacity 0.1s linear;
+    right: 0rem;
+    bottom: 20rem;
+}
+
+#nanti{
+    position: absolute;
+    z-index: 1;
+    width: 40rem;
+    transition: transform 0.1s linear, opacity 0.1s linear;
+    left: 25rem;
+    bottom: -10rem;
+}
+
+
+#bge{
+    position: absolute;
+    bottom: 0%;
+    height: 70rem;
+}
+
+#bge2{
+    position: absolute;
+    top: 0%;
+    height: 70rem;
+}
+
+#bge3{
+    position: absolute;
+    bottom: 0%;
+    height: 70rem;
+
+}
+
+#bge4{
+    position: absolute;
+    top: 0%;
+    height: 70rem;
+
+}
+
+
+
+#bge5{
+    position: absolute;
+    height: 70rem;
+    bottom: -2rem;
+}
+
+.chapter{
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    background-image: url('tysa.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; /* image covers entire section */
+    height: 140vh; /* your scroll space */
+
+}
+
+.chapterr{
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    background-image: url('blackspike.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; /* image covers entire section */
+    height: 140vh; /* your scroll space */
+
+}
+
+#vhead{
+    position: absolute;
+    width: 80rem;
+    right: 15rem;
+    top: -80rem;
+    z-index: 0;
+}
+
+.white {
+    position: relative;
+    display: flex;
+    justify-content: center;  /* horizontal centering */
+    align-items: center;      /* vertical centering */
+    background-color: rgb(0, 0, 0);
+    min-height: 120vh;        /* use min-height for better responsiveness */
+    padding: 2rem;            /* optional: spacing on smaller screens */
+}
+
+.chaptersec {
+    display: flex;
+    flex-wrap: wrap;                 /* allows items to go to next line */
+    gap: 2rem;                       /* spacing between chapters */
+    justify-content: center;          /* center items in each row */
+    background-color: #000000;
+    
+}
+
+.chapcont {
+    display: flex;
+    flex-direction: column; /* stack image above title */
+    align-items: center;
+    text-align: center;
+    width: 20rem;           /* default width for desktop */
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.chapcont img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border: 0.2rem solid #000;       
+    border-radius: 4px;           
+    box-shadow: 0 20px 8px rgba(0,0,0,0.2); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* smooth animation */
+}
+
+.chapcont img:hover {
+    transform: scale(1.05); /* slightly enlarge image */
+    box-shadow: 0 25px 15px rgba(0,0,0,0.4); /* stronger shadow on hover */
+    border-color: #a4a4a4; /* change border color on hover */
+}
+
+.chapcont h1 {
+    font-size: 1.5rem;
+    margin-top: 0.5rem;
+    transition: transform 0.3s ease, color 0.3s ease; /* smooth animation */
+    cursor: pointer; /* shows pointer on hover */
+    color: white;
+}
+
+.chapcont h1:hover {
+    color: #ff0000;       /* changes text color on hover */
+    transform: scale(1.1); /* slightly enlarge text */
+    text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.3); /* subtle shadow/glow */
+}
+
+/* ------------------ MEDIA QUERIES ------------------ */
+
+/* Large tablets / small desktops */
+@media (max-width: 1200px) {
+    .chapcont {
+        width: 18rem;  /* slightly smaller */
+    }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+    .chapcont {
+        width: 14rem;  /* 3-4 per row */
+    }
+
+    .chapcont h1 {
+        font-size: 1.2rem; /* smaller titles */
+    }
+}
+
+/* Large phones / portrait tablets */
+@media (max-width: 768px) {
+    .chapcont {
+        width: 12rem;  /* 2-3 per row */
+    }
+
+    .chapcont h1 {
+        font-size: 1rem;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    .chapcont {
+        width: 90%;   /* 1 per row, almost full width */
+    }
+
+    .chapcont h1 {
+        font-size: 0.9rem;
+    }
+}
+
+.symbiote {
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: 155vh;             /* you can reduce on small screens via media queries */
+    color: rgb(0, 0, 0);
+    margin: 0;
+    width: 100%;
+    background-image: url('graybg.png');
+    background-size: cover;
+    background-position: center;
+}
+
+
+.symbiote img {
+    position: absolute;
+    max-width: 90vw;          /* responsive max width */
+    height: auto;
+}
+
+/* Clouds responsive */
+#cloud, #cloud2, #cloud3, #cloud4, #cloud5 {
+    position: absolute;
+    z-index: 2;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+
+#zoom {
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    bottom: 10vh;
+    transform: scale(2) translateY(10vh);
+}
+
+#zoomx {
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    bottom: 5vh;
+    transform: scale(3) translateY(10vh);
+}
+
+#zoomy {
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    bottom: -3vh;
+    right: 20vw;
+    transform: scale(3) translateY(10vh);
+}
+
+#blackspike{
+    width: 100%; 
+    height: auto;
+    opacity: 0;
+}
+
+
+
+@media (max-width: 480px) {
+    .parallax {
+        background-image: url('tphone.gif'); /* mobile background */
+        height: 60vh;
+            background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover; /* image covers entire section */
+    }
+    #title {
+        width: 2rem;
+        top: 10%;
+        font-size: 1.5rem;
+    }
+
+    #tvenom {
+        bottom: 1rem;   /* near bottom edge */
+        width: 80%;        /* scale down further */
+    }
+
+    #zoom {
+        font-size: 1.4rem;
+        bottom: 6vh;
+        transform: scale(1.2) translateY(4vh);
+    }
+
+    #zoomx {
+        font-size: 1.4rem;
+        bottom: 3vh;
+        transform: scale(1.3) translateY(4vh);
+    }
+
+    #zoomy {
+        font-size: 1.4rem;
+        bottom: 0;
+        right: 0;
+        transform: scale(1.3) translateY(4vh);
+    }
+
+}
+
+#spike{
+    width: 100%;
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+    #cloud  { top: 7vw; width: 90vw; right: -50vw; }
+    #cloud2 { top: 6vw;  width: 100vw; right: -10vw; }
+    #cloud3 { top: 5vw;  width: 70vw; right: -58vw; }
+    #cloud4 { top: 28vw; width: 80vw; right: -10vw; }
+    #cloud5 { top: 28vw; width: 80vw; right: -20; }
+
+    #panel1 {
+        width: 90vw;
+        bottom: 35vh;
+        left: 17vh;
+    }
+
+    #introduction{
+        left: 32.5vh;
+    }
+    
+    
+    #panel2 {
+        width: 90vw;
+        bottom: 50vh;
+        left: 3vh;
+    }
+
+    #panel2text{
+        font-size: 1.4rem;
+        bottom: 40vh;
+        left: 4vh;
+    }
+
+    #panel3 {
+        width: 50vw;
+        top: 40vh;
+        left: 20vh;
+    }
+
+    #agh {
+        width: 40vw;
+        top: 20vh;
+        left: 40vh;
+    }
+
+    #panel3text{
+        font-size: 1.2rem;
+        top: 35vh;
+        left: 40vh;
+    }
+
+    #panel6 {
+        width: 50vw;
+        height: 60vw;
+        top: 70vh;
+        left: 48vh;
+    }
+    
+    #ah {
+        width: 30vw;
+        top: 70vh;
+        left: 35vh;
+    }
+    
+    #panel6text{
+        font-size: 1.3rem;
+        top: 75vh;
+        right: 40vh;
+    }
+
+    #panelbg{
+        width: 55vw;
+        height: 65vw;
+        left: 2vh;
+        bottom: 30vh;
+    }
+
+    #panel4{
+        width: 55vw;
+        height: 65vw;
+        left: 20vh;
+        bottom: 30vh;
+    }
+
+    #paneltxt{
+        width: 30vw;
+        left: 25vh;
+        bottom: 65vh;
+    }
+
+    #panel4text{
+        font-size: 1.4rem;
+        left: 42vh;
+        bottom: 35vh;
+    }
+
+    #panel5{
+        width: 80vw;
+        height: 80vw;
+        left: 30vh;
+    }
+
+    #panel5text{
+        width: 80vw;
+        height: 80vw;
+        top: -5vh;
+        left: 20vh;
+    }
+
+    #bge{
+        width: 100%;
+        height: 100%;
+    }
+    #bge2{
+        width: 100%;
+        height: 100%;
+    }
+    #bge3{
+        bottom: -30vh;
+        width: 100%;
+        height: 100%;
+    }
+
+    #bge4{
+        width: 100%;
+        height: 100%;
+    }
+
+    #bge5{
+        bottom: -50vh;
+        width: 100%;
+        height: 100%;
+        
+    }
+
+    #cvenom{
+        width: 50vw;
+        left: 10vh;
+    }
+    #nvenom{
+        width: 30vw;
+        left: 18vh;
+    }
+
+    #ctoxin{
+        width: 50vw;
+        right: -3vh;
+        bottom: -28vh;
+    }
+    #ntoxin{
+        width: 30vw;
+        right: 10vh;
+        bottom: 15vh;
+    }
+
+    #cbrock{
+        width: 50vw;
+        left: 13vh;
+        top: 50vh;
+    }
+    #nbrock{
+        width: 40vw;
+        left: 18vh;
+        bottom: -40vh;
+    }
+
+
+    #cagony{
+        width: 50vw;
+        right: -15vh;
+    }
+
+    
+    #nagony{
+        width: 30vw;
+        right: -5vh;
+    }
+    
+    #carnage{
+        width: 50vw;
+        left: 25vh;
+        bottom: -10vh;
+    }
+
+    #ncarnage{
+        width: 40vw;
+        left: 15vh;
+        bottom: 25vh;
+    }
+
+
+    #cphage{
+        width: 60vw;
+        left: 10vh;
+        bottom: -55vh;
+    }
+
+    #nphage{
+        width: 40vw;
+        left: 10vh;
+        bottom: -10vh;
+    }
+
+    #criot{
+        width: 60vw;
+        top: 22vh;
+        right: -20vh;
+    }
+
+    
+    #nriot{
+        width: 40vw;
+        bottom: -20vh;
+        right: -5vh;
+    }
+
+    #chybrid{
+        width: 60vw;
+        bottom: 30vh;
+        right: -10vh;
+    }
+    
+    #nhybrid{
+        width: 40vw;
+        bottom: 10vh;
+        right: 10vh;
+    }
+
+    #csleeper{
+        width: 80vw;
+        bottom: -70vh;
+        right: -10vh;
+    }
+    
+    #nsleeper{
+        width: 40vw;
+        bottom: -5vh;
+        left: 20vh;
+    }
+
+    #clasher{
+        width: 80vw;
+        bottom: -25vh;
+        right: -10vh;
+    }
+    
+    
+    #nlasher{
+        width: 40vw;
+        bottom: 30vh;
+        left: 20vh;
+    }
+    
+    #canti{
+        width: 80vw;
+        top: 35vh;
+        right: -35vh;
+    }
+    
+    #nanti{
+        width: 70vw;
+        bottom: -30vh;
+        left: 20vh;
+    }
+
+    #vhead{
+        width: 130vw;
+        left: 2vh;
+        bottom: auto;
+    }
+
+    #spike{
+        height: 120vh;
+    }
+
+    #blackspike{
+        height: 170vh;
+        opacity: 1;
+    }
+}
+
